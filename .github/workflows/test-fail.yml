@@ -1,0 +1,8 @@
+name: Test Failure Email
+on: workflow_dispatch
+jobs:
+  fail:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deliberate failure
+        run: exit 1
